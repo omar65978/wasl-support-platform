@@ -383,7 +383,7 @@
 }
 .overview-main-stat > app-icon {
   grid-column: 1/-1;
-  color: #c0d3ff;
+  color: #bcd6d2;
   margin-bottom: 15px;
 }
 .overview-main-stat > span {
@@ -396,7 +396,7 @@
 }
 .overview-main-stat p {
   font-size: 11px;
-  color: #d1ddfa;
+  color: #c9d9d6;
   grid-column: 1/-1;
 }
 .overview-stats {

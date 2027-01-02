@@ -14,7 +14,7 @@
   const root = document.documentElement;
   root.dataset.theme = theme;
   root.style.colorScheme = theme;
-  root.style.backgroundColor = theme === 'dark' ? '#111b29' : '#f2f5fa';
+  root.style.backgroundColor = theme === 'dark' ? '#0f1618' : '#eff1f0';
   document
     .querySelector('meta[name="theme-color"]')
     ?.setAttribute('content', root.style.backgroundColor);

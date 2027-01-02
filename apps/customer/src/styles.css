@@ -82,7 +82,7 @@
 .customer-hero p {
   font-size: 12px;
   line-height: 1.8;
-  color: #dbe5ff;
+  color: #cbdad7;
   max-width: 42ch;
   margin-bottom: 24px;
 }
@@ -128,7 +128,7 @@
   padding: 20px;
   position: relative;
   transform: rotate(-5deg);
-  box-shadow: 0 16px 24px #17378c30;
+  box-shadow: 0 16px 24px #0d1b1e30;
 }
 .hero-ticket-header {
   font-size: 10px;
@@ -168,7 +168,7 @@
 .hero-float {
   position: absolute;
   background: var(--yellow);
-  color: #594715;
+  color: #4e3c11;
   width: 45px;
   height: 45px;
   border-radius: 13px;
@@ -178,7 +178,7 @@
   inset-inline-end: 12px;
   bottom: 17px;
   transform: rotate(7deg);
-  box-shadow: 0 5px 15px #193ea922;
+  box-shadow: 0 5px 15px #0d1b1e22;
 }
 .customer-content {
   display: grid;
